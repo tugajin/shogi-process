@@ -1,8 +1,8 @@
-time: 2026-12-05 22:15:01 JST
+time: 2026-12-05 22:30:01 JST
 loop: stopped
 engine: running
 trainer: running
-gpu: 100 %, 529 MiB, 91
+gpu: 85 %, 529 MiB, 93
 disk_used: 84%
 --- summary.txt (whitelisted, last 6) ---
 gen 6 (model_tree6 vs model_tree5): decisive_rate_a=0.5300
