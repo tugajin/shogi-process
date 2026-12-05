@@ -1,8 +1,8 @@
-time: 2026-12-06 06:30:01 JST
+time: 2026-12-06 06:45:01 JST
 loop: stopped
 engine: running
 trainer: stopped
-gpu: 98 %, 643 MiB, 75
+gpu: 100 %, 4025 MiB, 93
 disk_used: 84%
 --- summary.txt (whitelisted, last 6) ---
 gen 6 (model_tree6 vs model_tree5): decisive_rate_a=0.5300
@@ -11,23 +11,21 @@ gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4900
   ALL                    n=15000  A55=0.468 A55e=0.612 top4=0.821 B55=0.702 (72463) V55=0.743
 gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4950
   ALL                    n=15000  A55=0.469 A55e=0.614 top4=0.824 B55=0.696 (72463) V55=0.748
+--- gen11vfCA_match.log ---
+MATCH_PROGRESS [20261206-063700] games=20/200 (10%) elapsed=255s speed=282.353/h eta=2295s a_win=16 b_win=4 draw=0 decisive_rate_a=0.8000
+MATCH_PROGRESS [20261206-063939] games=30/200 (15%) elapsed=414s speed=260.87/h eta=2346s a_win=24 b_win=6 draw=0 decisive_rate_a=0.8000
+MATCH_PROGRESS [20261206-064107] games=40/200 (20%) elapsed=502s speed=286.853/h eta=2008s a_win=29 b_win=11 draw=0 decisive_rate_a=0.7250
+MATCH_PROGRESS [20261206-064320] games=50/200 (25%) elapsed=635s speed=283.465/h eta=1905s a_win=35 b_win=15 draw=0 decisive_rate_a=0.7000
+mtime: 2026-12-06 06:43:20
+--- gen11vfC_audit.log ---
+ALL                    n=15000  A55=0.445 A55e=0.580 top4=0.780 B55=0.686 (72463) V55=0.752
+mtime: 2026-12-06 06:32:44
 --- gen11vfA_audit.log ---
-mtime: 2026-12-06 06:29:58
+ALL                    n=15000  A55=0.468 A55e=0.612 top4=0.821 B55=0.698 (72463) V55=0.745
+mtime: 2026-12-06 06:31:07
 --- gen11vfC_train.log ---
 epoch:16 avg loss:1.3828 steps:76517 sec:24900
 epoch:17 avg loss:1.3264 steps:81018 sec:26660
 epoch:18 avg loss:1.2838 steps:85519 sec:28011
 epoch:19 avg loss:1.2358 steps:90020 sec:29297
 mtime: 2026-12-06 01:46:00
---- gen11vfA_train.log ---
-epoch:16 avg loss:1.3428 steps:55267 sec:16283
-epoch:17 avg loss:1.2912 steps:58518 sec:17270
-epoch:18 avg loss:1.2523 steps:61769 sec:18265
-epoch:19 avg loss:1.1921 steps:65020 sec:19269
-mtime: 2026-12-05 12:08:24
---- gen7_match.log ---
-MATCH_PROGRESS [20261203-001906] games=200/200 (100%) elapsed=3195s speed=225.352/h eta=0s a_win=99 b_win=101 draw=0 decisive_rate_a=0.4950
-MATCH_RESULT games=200 a_win=99 b_win=101 draw=0 decisive_rate_a=0.4950 score_rate_a=0.4950
-MATCH_RESULT_A_SENTE a_win=52 b_win=48 draw=0 decisive_rate_a=0.5200
-MATCH_RESULT_A_GOTE a_win=47 b_win=53 draw=0 decisive_rate_a=0.4700
-mtime: 2026-12-03 00:19:06
