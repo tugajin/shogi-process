@@ -1,8 +1,8 @@
-time: 2026-12-06 13:45:01 JST
+time: 2026-12-06 14:00:01 JST
 loop: stopped
 engine: running
 trainer: stopped
-gpu: 98 %, 3453 MiB, 93
+gpu: 100 %, 3453 MiB, 93
 disk_used: 84%
 --- summary.txt (whitelisted, last 6) ---
 gen 6 (model_tree6 vs model_tree5): decisive_rate_a=0.5300
@@ -12,11 +12,11 @@ gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4900
 gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4950
   ALL                    n=15000  A55=0.469 A55e=0.614 top4=0.824 B55=0.696 (72463) V55=0.748
 --- gen11vfCsubB_match.log ---
-MATCH_PROGRESS [20261206-133853] games=20/200 (10%) elapsed=302s speed=238.411/h eta=2718s a_win=13 b_win=7 draw=0 decisive_rate_a=0.6500
-MATCH_PROGRESS [20261206-134037] games=30/200 (15%) elapsed=406s speed=266.01/h eta=2300s a_win=19 b_win=11 draw=0 decisive_rate_a=0.6333
-MATCH_PROGRESS [20261206-134204] games=40/200 (20%) elapsed=493s speed=292.089/h eta=1972s a_win=25 b_win=15 draw=0 decisive_rate_a=0.6250
-MATCH_PROGRESS [20261206-134433] games=50/200 (25%) elapsed=642s speed=280.374/h eta=1926s a_win=32 b_win=18 draw=0 decisive_rate_a=0.6400
-mtime: 2026-12-06 13:44:33
+MATCH_PROGRESS [20261206-135244] games=80/200 (40%) elapsed=1133s speed=254.192/h eta=1699s a_win=48 b_win=32 draw=0 decisive_rate_a=0.6000
+MATCH_PROGRESS [20261206-135431] games=90/200 (45%) elapsed=1240s speed=261.29/h eta=1515s a_win=54 b_win=36 draw=0 decisive_rate_a=0.6000
+MATCH_PROGRESS [20261206-135704] games=100/200 (50%) elapsed=1394s speed=258.25/h eta=1394s a_win=60 b_win=40 draw=0 decisive_rate_a=0.6000
+MATCH_PROGRESS [20261206-135913] games=110/200 (55%) elapsed=1522s speed=260.184/h eta=1245s a_win=66 b_win=44 draw=0 decisive_rate_a=0.6000
+mtime: 2026-12-06 13:59:13
 --- gen11vfCsub_audit.log ---
 ALL                    n=15000  A55=0.420 A55e=0.551 top4=0.758 B55=0.675 (72463) V55=0.735
 mtime: 2026-12-06 13:33:49
