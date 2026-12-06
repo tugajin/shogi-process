@@ -1,8 +1,8 @@
-time: 2026-12-06 11:15:01 JST
+time: 2026-12-06 11:30:01 JST
 loop: stopped
 engine: running
-trainer: stopped
-gpu: 100 %, 4023 MiB, 93
+trainer: running
+gpu: 86 %, 529 MiB, 93
 disk_used: 84%
 --- summary.txt (whitelisted, last 6) ---
 gen 6 (model_tree6 vs model_tree5): decisive_rate_a=0.5300
@@ -11,12 +11,16 @@ gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4900
   ALL                    n=15000  A55=0.468 A55e=0.612 top4=0.821 B55=0.702 (72463) V55=0.743
 gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4950
   ALL                    n=15000  A55=0.469 A55e=0.614 top4=0.824 B55=0.696 (72463) V55=0.748
+--- gen11vfCsub_train.log ---
+records: 1,152,060
+epoch:0 avg loss:13.6120 steps:1407 sec:399
+mtime: 2026-12-06 11:26:31
 --- gen11vfCB_match.log ---
-MATCH_PROGRESS [20261206-110614] games=140/200 (70%) elapsed=1788s speed=281.879/h eta=766s a_win=87 b_win=53 draw=0 decisive_rate_a=0.6214
-MATCH_PROGRESS [20261206-110737] games=150/200 (75%) elapsed=1871s speed=288.616/h eta=623s a_win=92 b_win=58 draw=0 decisive_rate_a=0.6133
-MATCH_PROGRESS [20261206-111048] games=160/200 (80%) elapsed=2061s speed=279.476/h eta=515s a_win=98 b_win=62 draw=0 decisive_rate_a=0.6125
-MATCH_PROGRESS [20261206-111258] games=170/200 (85%) elapsed=2192s speed=279.197/h eta=386s a_win=108 b_win=62 draw=0 decisive_rate_a=0.6353
-mtime: 2026-12-06 11:12:58
+MATCH_PROGRESS [20261206-111941] games=200/200 (100%) elapsed=2594s speed=277.564/h eta=0s a_win=122 b_win=78 draw=0 decisive_rate_a=0.6100
+MATCH_RESULT games=200 a_win=122 b_win=78 draw=0 decisive_rate_a=0.6100 score_rate_a=0.6100
+MATCH_RESULT_A_SENTE a_win=55 b_win=45 draw=0 decisive_rate_a=0.5500
+MATCH_RESULT_A_GOTE a_win=67 b_win=33 draw=0 decisive_rate_a=0.6700
+mtime: 2026-12-06 11:19:41
 --- gen11vfBA_match.log ---
 MATCH_PROGRESS [20261206-103625] games=200/200 (100%) elapsed=2505s speed=287.425/h eta=0s a_win=88 b_win=112 draw=0 decisive_rate_a=0.4400
 MATCH_RESULT games=200 a_win=88 b_win=112 draw=0 decisive_rate_a=0.4400 score_rate_a=0.4400
@@ -26,9 +30,3 @@ mtime: 2026-12-06 10:36:25
 --- gen11vfB_audit.log ---
 ALL                    n=15000  A55=0.416 A55e=0.547 top4=0.763 B55=0.670 (72463) V55=0.732
 mtime: 2026-12-06 09:54:38
---- gen11vfB_train.log ---
-epoch:16 avg loss:1.4030 steps:23970 sec:6701
-epoch:17 avg loss:1.3490 steps:25380 sec:7089
-epoch:18 avg loss:1.2714 steps:26790 sec:7479
-epoch:19 avg loss:1.2335 steps:28200 sec:7870
-mtime: 2026-12-06 09:52:42
