@@ -1,8 +1,8 @@
-time: 2026-12-06 12:30:01 JST
+time: 2026-12-06 12:45:01 JST
 loop: stopped
 engine: running
 trainer: running
-gpu: 83 %, 529 MiB, 93
+gpu: 79 %, 529 MiB, 94
 disk_used: 84%
 --- summary.txt (whitelisted, last 6) ---
 gen 6 (model_tree6 vs model_tree5): decisive_rate_a=0.5300
@@ -12,11 +12,11 @@ gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4900
 gen 7 (model_tree7 vs model_tree6_b10): decisive_rate_a=0.4950
   ALL                    n=15000  A55=0.469 A55e=0.614 top4=0.824 B55=0.696 (72463) V55=0.748
 --- gen11vfCsub_train.log ---
-epoch:6 avg loss:2.9198 steps:9849 sec:2780
-epoch:7 avg loss:2.5268 steps:11256 sec:3178
 epoch:8 avg loss:2.2230 steps:12663 sec:3572
 epoch:9 avg loss:2.0045 steps:14070 sec:3968
-mtime: 2026-12-06 12:26:01
+epoch:10 avg loss:1.8072 steps:15477 sec:4363
+epoch:11 avg loss:1.6662 steps:16884 sec:4754
+mtime: 2026-12-06 12:39:07
 --- gen11vfCB_match.log ---
 MATCH_PROGRESS [20261206-111941] games=200/200 (100%) elapsed=2594s speed=277.564/h eta=0s a_win=122 b_win=78 draw=0 decisive_rate_a=0.6100
 MATCH_RESULT games=200 a_win=122 b_win=78 draw=0 decisive_rate_a=0.6100 score_rate_a=0.6100
